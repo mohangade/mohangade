@@ -1,0 +1,13 @@
+D:\Project\mohangade\bin\Release\net9.0\publish\KiteMonitorAPI.exe
+D:\Project\mohangade\bin\Release\net9.0\publish\appsettings.Development.json
+D:\Project\mohangade\bin\Release\net9.0\publish\appsettings.json
+D:\Project\mohangade\bin\Release\net9.0\publish\KiteMonitorAPI.dll
+D:\Project\mohangade\bin\Release\net9.0\publish\KiteMonitorAPI.deps.json
+D:\Project\mohangade\bin\Release\net9.0\publish\KiteMonitorAPI.runtimeconfig.json
+D:\Project\mohangade\bin\Release\net9.0\publish\KiteMonitorAPI.pdb
+D:\Project\mohangade\bin\Release\net9.0\publish\Microsoft.AspNetCore.OpenApi.dll
+D:\Project\mohangade\bin\Release\net9.0\publish\Microsoft.OpenApi.dll
+D:\Project\mohangade\bin\Release\net9.0\publish\Newtonsoft.Json.dll
+D:\Project\mohangade\bin\Release\net9.0\publish\Swashbuckle.AspNetCore.Swagger.dll
+D:\Project\mohangade\bin\Release\net9.0\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Project\mohangade\bin\Release\net9.0\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
